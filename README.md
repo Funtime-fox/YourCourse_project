@@ -1,9 +1,9 @@
 # YourCourse - Платформа для онлайн-школ
 
-Онлайн-платформа для создания и прохождения курсов. Проект позволяет авторам создавать курсы, разбивать их на модули и добавлять различные типы уроков (видео,тесты,домашние задания),а студентам - записываться на курсы и отслеживать свой прогресс
+Онлайн-платформа для создания и прохождения курсов. Проект позволяет авторам создавать курсы, разбивать их на модули и добавлять различные типы уроков (видео, тесты, домашние задания), а студентам — записываться на курсы и отслеживать свой прогресс.
+
 ## Начало работы
 
-Эти инструкции предоставят вам копию проекта и помогут запустить на вашем локальном компьютере для разработки и тестирования.
 Эти инструкции предоставят вам копию проекта и помогут запустить его на вашем локальном компьютере для разработки и тестирования.
 
 ### Необходимые условия
@@ -21,93 +21,54 @@
 
 1.  **Клонируйте репозиторий:**
     ```bash
-    git clone https://github.com/your-username/GetCourseClone.git
-    cd GetCourseClone
-    ```
+    git clone https://github.com/Funtime-fox/YourCourse_project.git
+    cd YourCourse_project
+Настройте базу данных (SQL Server):
 
-2.  **Настройте базу данных (SQL Server):**
-    *   Откройте SSMS и подключитесь к вашему серверу.
-    *   Создайте базу данных (например, `GetCourseDB`).
-    *   Выполните SQL-скрипты для создания таблиц: `Users`, `Courses`, `Modules`, `Lessons`, `Enrollments`.
-    *   *Примечание: убедитесь, что в таблице `Lessons` добавлены колонки `thumbnail_url` и `type` (video, test, homework).*
+Откройте SSMS и подключитесь к вашему серверу.
 
-3.  **Настройте Бэкенд:**
-    ```bash
-    cd server
-    npm install
-    ```
-    Создайте файл `.env` в папке `server` и добавьте следующие переменные:
-    ```env
-    PORT=5000
-    DB_USER=sa
-    DB_PASSWORD=ваш_пароль_от_sql
-    DB_SERVER=localhost
-    DB_DATABASE=GetCourseDB
-    JWT_SECRET=ваш_секретный_ключ
-    ```
+Создайте базу данных (например, GetCourseDB).
 
-4.  **Настройте Фронтенд:**
-    Откройте новый терминал:
-    ```bash
-    cd client
-    npm install
-    ```
-### Установка
+Выполните SQL-скрипты для создания таблиц: Users, Courses, Modules, Lessons, Enrollments.
 
-Пошаговая серия примеров, которые говорят, что вы должны запустить:
+Примечание: убедитесь, что в таблице Lessons добавлены колонки thumbnail_url и type (video, test, homework).
 
-1.  **Клонируйте репозиторий:**
-    ```bash
-    git clone https://github.com/your-username/GetCourseClone.git
-    cd GetCourseClone
-    ```
+Настройте Бэкенд:
 
-2.  **Настройте базу данных (SQL Server):**
-    *   Откройте SSMS и подключитесь к вашему серверу.
-    *   Создайте базу данных (например, `GetCourseDB`).
-    *   Выполните SQL-скрипты для создания таблиц: `Users`, `Courses`, `Modules`, `Lessons`, `Enrollments`.
-    *   *Примечание: убедитесь, что в таблице `Lessons` добавлены колонки `thumbnail_url` и `type` (video, test, homework).*
+bash
+cd server
+npm install
+Создайте файл .env в папке server и добавьте следующие переменные:
 
-3.  **Настройте Бэкенд:**
-    ```bash
-    cd server
-    npm install
-    ```
-    Создайте файл `.env` в папке `server` и добавьте следующие переменные:
-    ```env
-    PORT=5000
-    DB_USER=sa
-    DB_PASSWORD=ваш_пароль_от_sql
-    DB_SERVER=localhost
-    DB_DATABASE=GetCourseDB
-    JWT_SECRET=ваш_секретный_ключ
-    ```
+env
+PORT=5000
+DB_USER=sa
+DB_PASSWORD=ваш_пароль_от_sql
+DB_SERVER=localhost
+DB_DATABASE=GetCourseDB
+JWT_SECRET=ваш_секретный_ключ
+Настройте Фронтенд:
+Откройте новый терминал:
 
-4.  **Настройте Фронтенд:**
-    Откройте новый терминал:
-    ```bash
-    cd client
-    npm install
-    ```
-
-## Запуск приложения
-
+bash
+cd client
+npm install
+Запуск приложения
 Для работы приложения необходимо запустить одновременно и сервер, и клиент.
 
-**Терминал 1 (Бэкенд):**
-```bash
+Терминал 1 (Бэкенд):
+
+bash
 cd server
 npx nodemon index.js
+Терминал 2 (Фронтенд):
 
-**Терминал 2 (Фронтенд):**
-```bash
+bash
 cd client
 npm run dev
-
 Клиент запустится на http://localhost:5173
- 
+
 Откройте http://localhost:5173 в вашем браузере.
 
-## Авторы
-
-* **Заруба Елизавета** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth](https://github.com/Funtime-fox/YourCourse_project)
+Авторы
+Заруба Елизавета - Initial work - [Funtime-fox](https://github.com/Funtime-fox/YourCourse_project)
