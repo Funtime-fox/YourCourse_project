@@ -100,6 +100,7 @@ cd server
 npx nodemon index.js
 
 **Терминал 2 (Фронтенд):**
+```bash
 cd client
 npm run dev
 
